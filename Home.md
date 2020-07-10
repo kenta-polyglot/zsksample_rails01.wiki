@@ -1,8 +1,11 @@
 # 手順
 
-## GitHub Organizationの作成と招待
+## 代表者の決定
 
 - チームの代表者の方を一人決めてください。
+
+## GitHub Organizationの作成と招待
+
 - 代表者の方は、[こちら](https://docs.github.com/ja/github/setting-up-and-managing-organizations-and-teams/creating-a-new-organization-from-scratch)のドキュメントを参照して、GitHub Organizationを新規に作成してください。
   - 料金プランは「Free」を選択してください。
   - Organizaion名は何でも構いません。良い命名が浮かばなければ「zskteam-{年月日}-{時分秒}」(例：zskteam-20200710-160452)などでよいでしょう。
@@ -15,19 +18,39 @@
 
 ## サンプルリポジトリをOrganizationにfork
 
-- [こちら](https://docs.github.com/ja/github/getting-started-with-github/fork-a-repo)のドキュメントを参照して、[zsksample_rails01](https://github.com/kenta-polyglot/zsksample_rails01)リポジトリを、先ほど作成したOrganizationにforkしてください。
+- 代表者の方は、[こちら](https://docs.github.com/ja/github/getting-started-with-github/fork-a-repo)のドキュメントを参照して、[zsksample_rails01](https://github.com/kenta-polyglot/zsksample_rails01)リポジトリを、先ほど作成したOrganizationにforkしてください。
 
 ## Teamの作成と招待
 
-- [こちら](https://docs.github.com/ja/github/setting-up-and-managing-organizations-and-teams/creating-a-team)のドキュメントを参照して、先ほど作成したOrganizationに「administrators」というTeamを作成してください。
+- 代表者の方は、[こちら](https://docs.github.com/ja/github/setting-up-and-managing-organizations-and-teams/creating-a-team)のドキュメントを参照して、先ほど作成したOrganizationに「administrators」というTeamを作成してください。
   - 「Team visibility」は「Visible」を選択してください。
   - 作成したTeamの「Members」タブで、チームメンバーを招待しておいてください。
 
 ## リポジトリに対するチームの権限設定
 
-- forkしてきたリポジトリの「Settings」タブを選択してください。
+- 代表者の方は、forkしてきたリポジトリの「Settings」タブを選択してください。
 - Settings画面で「Manage Access」を選択してください。
 - 「Invite teams or people」ボタンをクリックしてください。
 - 「オーガニゼーション名/administrators」チームを選択してください。
   - 「administrators」だけだと関係ないチームも表示されるので注意してください。
 - 「オーガニゼーション名/administrators」チームに対して「Admin」権限を選択して、招待を完了させてください。
+
+## ZenHub Extensionのインストール
+
+- 全てのメンバーの方は、[こちら](https://www.zenhub.com/extension)のリンク先から、ブラウザのZenHub用拡張機能をインストールしておいてください。
+
+## ZenHubの設定
+
+- 代表者の方は、[app.zenhub.com](https://app.zenhub.com/)にアクセスしてください。
+- 「Sign in with GitHub」ボタンが表示される場合はクリックしてください。
+  - まだZenHubアプリケーションの認証が済んでいない場合は「Authorize ZenHub」画面が表示されるので、この画面で「Organization access」の右側に表示される「Grant」ボタンをクリックした上で、「Authorize ZenHubIO」ボタンをクリックしてください。
+  - 「Authorize ZenHubIO」ボタンをクリックすると、「Select an Organization」ダイアログが表示されますので、次の手順に進んでください。
+- 「Select an Organization」ダイアログが表示されたら、先ほど作成したOrganizationが表示されているか確認してください。
+  - 先ほど作成したOrganizationが表示されていない場合は、代表者の方のGitHubアカウントの「Settings」(GitHubの画面右上のプルダウンで表示されます)を選択し、表示される設定画面の左のタブから「Applications」を選択し、さらに「Authorized OAuth Apps」を選択し、表示されるアプリケーションから「ZenHub」を選択してください。
+  - するとZenHubアプリケーションの設定画面が表示されますので、画面下部の「Organization access」で、先ほど作成したOrganizationにチェックが入っていない場合は、「Grant」ボタンをクリックしてアプリケーションを承認してください。
+  - 以上でZenHub上で先ほど作成したOrganizationが表示されるようになりますので、[app.zenhub.com](https://app.zenhub.com/)に再度アクセスしてください。
+- 「Select an Organization」ダイアログで先ほど作成したOrganizationが表示されるようになっていたら、そのOrganizationを選択してください。
+- 画面左に「Create new Workspace」というボタンが表示されますのでクリックしてください。
+- 「Create new Workspace」画面で、「Workspace name」に「zsksample_rails01」と入力し、「Connected repos」で「+ Add Repos」ボタンをクリックし、「zsksample_rails01」リポジトリを選択し、「Add」ボタンをクリックしてください。
+- 「Create new Workspace」画面に戻りますので、画面下部の「Next」ボタンをクリックしてください。
+- 次の画面では画面右下の「Complete Board Setup」ボタンをクリックしてください。
