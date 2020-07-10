@@ -43,7 +43,7 @@
 
 - 代表者の方は、[app.zenhub.com](https://app.zenhub.com/)にアクセスしてください。
 - 「Sign in with GitHub」ボタンが表示される場合はクリックしてください。
-  - まだZenHubアプリケーションの認証が済んでいない場合は「Authorize ZenHub」画面が表示されるので、この画面で「Organization access」の右側に表示される「Grant」ボタンをクリックした上で、「Authorize ZenHubIO」ボタンをクリックしてください。
+  - まだZenHubアプリケーションの認証が済んでいない場合は「Authorize ZenHub」画面が表示されるので、この画面で「Organization access」の下に、先ほど作成したOrganizationが表示されていることを確認して、そのOrganizationの右側に表示される「Grant」ボタンをクリックしてZenHubアプリケーションのOrganization Accessを有効にした上で、「Authorize ZenHubIO」ボタンをクリックしてください。
   - 「Authorize ZenHubIO」ボタンをクリックすると、「Select an Organization」ダイアログが表示されますので、次の手順に進んでください。
 - 「Select an Organization」ダイアログが表示されたら、先ほど作成したOrganizationが表示されているか確認してください。
   - 先ほど作成したOrganizationが表示されていない場合は、代表者の方のGitHubアカウントの「Settings」(GitHubの画面右上のプルダウンで表示されます)を選択し、表示される設定画面の左のタブから「Applications」を選択し、さらに「Authorized OAuth Apps」を選択し、表示されるアプリケーションから「ZenHub」を選択してください。
