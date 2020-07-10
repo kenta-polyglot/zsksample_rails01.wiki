@@ -54,3 +54,9 @@
 - 「Create new Workspace」画面で、「Workspace name」に「zsksample_rails01」と入力し、「Connected repos」で「+ Add Repos」ボタンをクリックし、「zsksample_rails01」リポジトリを選択し、「Add」ボタンをクリックしてください。
 - 「Create new Workspace」画面に戻りますので、画面下部の「Next」ボタンをクリックしてください。
 - 次の画面では画面右下の「Complete Board Setup」ボタンをクリックしてください。
+
+# Boardの設定
+
+# 備考
+
+- app.zenhub.comのBoardは、ZenHub Extensionがインストールできないブラウザからのアクセス用なので、通常はGitHubのリポジトリに表示される「ZenHub」タブからBoardやIssueの管理をおこなうようにしてください。
