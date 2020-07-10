@@ -49,7 +49,7 @@
   - 先ほど作成したOrganizationが表示されていない場合は、代表者の方のGitHubアカウントの「Settings」(GitHubの画面右上のプルダウンで表示されます)を選択し、表示される設定画面の左のタブから「Applications」を選択し、さらに「Authorized OAuth Apps」を選択し、表示されるアプリケーションから「ZenHub」を選択してください。
   - するとZenHubアプリケーションの設定画面が表示されますので、画面下部の「Organization access」で、先ほど作成したOrganizationにチェックが入っていない場合は、「Grant」ボタンをクリックしてアプリケーションを承認してください。
   - 以上でZenHub上で先ほど作成したOrganizationが表示されるようになりますので、[app.zenhub.com](https://app.zenhub.com/)に再度アクセスしてください。
-- 「Select an Organization」ダイアログで先ほど作成したOrganizationが表示されるようになっていたら、そのOrganizationを選択してください。
+- 「Select an Organization」ダイアログで先ほど作成したOrganizationが表示されるようになっていたら、そのOrganizationを選択してください。(6個以上Organizationに所属している場合は6個目以降はデフォルトでは表示されないので、その場合はダイアログの「Show all」ボタンをクリックしてください)
 - 画面左に「Create new Workspace」というボタンが表示されますのでクリックしてください。
 - 「Create new Workspace」画面で、「Workspace name」に「zsksample_rails01」と入力し、「Connected repos」で「+ Add Repos」ボタンをクリックし、「zsksample_rails01」リポジトリを選択し、「Add」ボタンをクリックしてください。
 - 「Create new Workspace」画面に戻りますので、画面下部の「Next」ボタンをクリックしてください。
