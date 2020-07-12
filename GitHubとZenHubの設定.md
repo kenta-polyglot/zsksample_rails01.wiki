@@ -52,7 +52,7 @@
   - 以上でZenHub上で先ほど作成したOrganizationが表示されるようになりますので、[app.zenhub.com](https://app.zenhub.com/)に再度アクセスしてください。
 - 「Select an Organization」ダイアログで先ほど作成したOrganizationが表示されるようになっていたら、そのOrganizationを選択してください。(6個以上Organizationに所属している場合は6個目以降はデフォルトでは表示されないので、その場合はダイアログの「Show all」ボタンをクリックしてください)
 - 画面左に「Create new Workspace」というボタンが表示されますのでクリックしてください。
-- 「Create new Workspace」画面で、「Workspace name」に「zsksample_rails01」と入力し、「Connected repos」で「+ Add Repos」ボタンをクリックし、「zsksample_rails01」リポジトリを選択し、「Add」ボタンをクリックしてください。
+- 「Create new Workspace」画面で、「Workspace name」に「zsksample_rails01」と入力し、「Connected repos」で「+ Add Repos」ボタンをクリックし、さきほどforkしてきた「zsksample_rails01」リポジトリを選択し、「Add」ボタンをクリックしてください。
 - 「Create new Workspace」画面に戻りますので、画面下部の「Next」ボタンをクリックしてください。
 - 次の画面では画面右下の「Complete Board Setup」ボタンをクリックしてください。
 
