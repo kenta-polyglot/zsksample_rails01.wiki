@@ -159,6 +159,25 @@
       - 「Require status checks to pass before merging」をチェック
         - 「Require branches to be up to date before merging」をチェック
         - 「Status checks found in the last week for this repository」で「check」をチェック
+
+## Herokuアプリケーションの作成
+
+- 代表者の方は、Herokuのアカウントをまだ持っていない場合は[heroku.com](https://jp.heroku.com/)にアクセスしてユーザー登録してください。
+- Herokuの[Dashboard](https://dashboard.heroku.com/apps)にアクセスしてください。
+- 画面右上の「New」から「Create new app」を選択してください。
+- 「Create new App」画面で「App name」に適当なアプリケーション名を入力してください。良いアプリケーション名が浮かばない場合は「zskteam-20200710-160452-rails」等で良いでしょう。(Herokuアプリケーションの最大文字数は30文字なので注意してください)「Choose a region」はデフォルトのUnited Statesをそのまま選択しておいてください。
+- 「Create app」ボタンをクリックして、アプリケーションの作成を完了してください。
+
+## Herokuデプロイ用のGitHub Secretsの作成
+
+- fork済みのGitHubリポジトリ画面を表示して「Settings」タブを選択してください。
+- 設定画面の左メニューの「Secrets」を選択してください。
+- 下記のSecretsを作成してください。
+  - HEROKU_APP_NAME：先ほどHerokuで作成したアプリケーション名を入力してください。
+  - HEROKU_LOGIN：Herokuでアプリケーションを作成した方の、Herokuアカウントのメールアドレスを入力してください。
+  - HEROKU_API_KEY：Heroku画面の右上のユーザアイコンから「Account settings」を選択し、アカウント設定画面下部の「API Key」の箇所で「Reveal」ボタンを押して表示される値を入力してください。
+- ここで作成したSecretsは、masterブランチにマージが発生した際に実行される、GitHub ActionsのDeployワークフローで使用されます。(ワークフローは.github/workflows/deploy.ymlで定義されています)
+
 # 備考
 
 - app.zenhub.comのBoardは、ZenHub Extensionがインストールできないブラウザからのアクセス用なので、通常はGitHubのリポジトリに表示される「ZenHub」タブからBoardやIssueの管理をおこなうようにしてください。
