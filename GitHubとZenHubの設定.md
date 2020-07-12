@@ -111,6 +111,20 @@
 
 ## GitHubリポジトリの設定変更
 
+- fork済みのGitHubリポジトリ画面を表示して「Actions」タブを選択してください。
+- 「I understand my workflows, go ahead and enable them」ボタンをクリックして、GitHub Actionsを有効にしてください。
+- 次に、後述する「ブランチ保護設定」用に、GitHub Actionsのワークフローを一回実行します。下記の手順でプルリクエストを作成してください。
+  - fork済みのGitHubリポジトリ画面でREADME.mdを選択してください。
+  - README.mdが表示されたら、右上の鉛筆ボタンをクリックして、編集モードにしてください。
+  - README.mdの先頭行に「# GitHub Actionsのワークフロー実行用に追記」と追記してください。
+  - 画面下部の「Commit changes」の領域で「Create a new branch for this commit and start a pull request」を選択してください。
+  - 「Propose changes」ボタンをクリックしてください。
+  - 「Open a pull request」画面で、コメント欄を一旦全削除して、「GitHub Actionsのワークフロー実行用にREADMEを変更」とだけ入力して「Create pull request」ボタンをクリックしてください。
+  - 以上で、.github/workflows/check.ymlに記載されているCheckワークフローが実行されます。初回実行はやや時間がかかります。
+    - もしCheckワークフローが失敗した場合は、プルリク画面の「Check / check (pull_request)」の右側に表示される「Details」リンクからワークフローの結果画面を表示して、画面右上の「Re-run jobs」を実行してください。(Cache用アクションのPost処理が時々失敗することがあります)
+    - もし「Re-run jobs」を実行しても失敗する場合は、この段階では一旦放置して頂いて構いません。(ワークフローを1回実行すればGitHubに認識されて後述する「ブランチ保護」の設定で選択できるようになるため)
+
+- fork済みのGitHubリポジトリに含まれる、GitHub Actions用のワークフローを認識させるために
 - fork済みのGitHubリポジトリ画面の右上の「Settings」を選択して設定画面を表示してください。
 - 設定画面の「Merge button」の領域で「Allow squash merging」のみをチェックしてください。
   - この設定をしておくと、プルリクがマージされる際にコミットが一つにまとめられます。(コミットメッセージはそのまま残ります)
