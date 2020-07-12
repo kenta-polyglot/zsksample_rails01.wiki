@@ -142,6 +142,7 @@
       - 「Status checks found in the last week for this repository」で「check」をチェック
     - Rules applied to everyone including administrators：
       - 「Allow force pushes」をチェック
+      - 「Allow deletions」をチェック
   - ルール2：
     - Branch name pattern：「master」
     - Protect matching branches：
