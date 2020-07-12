@@ -38,6 +38,7 @@
 ## ZenHub Extensionのインストール
 
 - 全てのメンバーの方は、[こちら](https://www.zenhub.com/extension)のリンク先から、ブラウザのZenHub用拡張機能をインストールしておいてください。
+  - ブラウザはChromeまたはFirefoxが前提となります。
 
 ## ZenHubの設定
 
