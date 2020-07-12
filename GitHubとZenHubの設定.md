@@ -67,6 +67,11 @@
 ![スクリーンショット 2020-07-10 17 11 13](https://user-images.githubusercontent.com/1457528/87132412-c908ba80-c2d0-11ea-9e8f-9b63f86d718c.png)
 - 以上でBoardの設定は完了です。
 
+## Boardの確認
+
+- 全てのメンバーの方は、forkされたリポジトリにアクセスし、「ZenHub」タブをクリックしてBoardが正しく表示されているか確認してください。
+  - 「ZenHub」タブが表示されていない場合は、ブラウザにZenHub拡張機能がインストールされているか確認してください。
+
 ## Milestoneの設定
 
 - マイルストーンは、Scrum開発の「スプリント期間」に該当します。ZenHubにおいてはBoard画面での絞り込みや、「[バーンダウンチャート](https://www.ryuzee.com/contents/blog/3548)」の表示等に使用されます。
@@ -104,11 +109,21 @@
 - Label一覧画面が表示されるので、追加したいLabel(例えば「feature」とか「design」とか「refactor」など)があればここで追加してください。
   - ラベルの種類としては[こちら](https://enpedia.rxy.jp/wiki/GitHub%E3%81%A7%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E4%B8%80%E8%A6%A7)のドキュメント等が参考になるでしょう。
 
-## Boardの確認
+## GitHubリポジトリの設定変更
 
-- 全てのメンバーの方は、forkされたリポジトリにアクセスし、「ZenHub」タブをクリックしてBoardが正しく表示されているか確認してください。
-  - 「ZenHub」タブが表示されていない場合は、ブラウザにZenHub拡張機能がインストールされているか確認してください。
-
+- fork済みのGitHubリポジトリ画面の右上の「Settings」を選択して設定画面を表示してください。
+- 設定画面の「Merge button」の領域で「Allow squash merging」のみをチェックしてください。
+  - この設定をしておくと、プルリクがマージされる際にコミットが一つにまとめられます。(コミットメッセージはそのまま残ります)
+- さらに「Automatically delete head branches 」もチェックしておいてください。マージ後に作業ブランチが自動で削除されるようになります。
+- 下記のような状態になっていればOKです。
+![スクリーンショット 2020-07-12 11 44 37](https://user-images.githubusercontent.com/1457528/87237803-5402c580-c435-11ea-839e-ff557925ea63.png)
+- 設定画面の左メニューで「Branches」を選択してください。
+- 「Default branch」で「develop」が選択されていることを確認してください。
+  - このチーム開発体験サービスでは、デフォルトブランチはmasterではなくdevelopを使用します。masterはHerokuへのリリース用ブランチとなります。
+- 「Branch protection rules」で、下記の3つのルールを追加してください。
+  - ルール1：
+    - Branch name pattern：「*」
+    - 
 # 備考
 
 - app.zenhub.comのBoardは、ZenHub Extensionがインストールできないブラウザからのアクセス用なので、通常はGitHubのリポジトリに表示される「ZenHub」タブからBoardやIssueの管理をおこなうようにしてください。
