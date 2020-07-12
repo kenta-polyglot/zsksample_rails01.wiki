@@ -133,7 +133,7 @@
 - 設定画面の左メニューで「Branches」を選択してください。
 - 「Default branch」で「develop」が選択されていることを確認してください。
   - このチーム開発体験サービスでは、デフォルトブランチはmasterではなくdevelopを使用します。masterはHerokuへのリリース用ブランチとなります。
-- 「Branch protection rules」で、下記の3つのルールを追加してください。
+- 「Branch protection rules」で、下記の3つのルールを追加してください。この設定により、
   - ルール1：
     - Branch name pattern：「*」
     - Protect matching branches：
@@ -145,15 +145,19 @@
   - ルール2：
     - Branch name pattern：「master」
     - Protect matching branches：
+      - 「Require pull request reviews before merging」をチェック
+        - 「Required approving reviews」で「1」(デフォルト値)を選択
       - 「Require status checks to pass before merging」をチェック
-      - 「Require branches to be up to date before merging」をチェック
-      - 「Status checks found in the last week for this repository」で「check」をチェック
+        - 「Require branches to be up to date before merging」をチェック
+        - 「Status checks found in the last week for this repository」で「check」をチェック
   - ルール3：
     - Branch name pattern：「develop」
     - Protect matching branches：
+      - 「Require pull request reviews before merging」をチェック
+        - 「Required approving reviews」で「1」(デフォルト値)を選択
       - 「Require status checks to pass before merging」をチェック
-      - 「Require branches to be up to date before merging」をチェック
-      - 「Status checks found in the last week for this repository」で「check」をチェック
+        - 「Require branches to be up to date before merging」をチェック
+        - 「Status checks found in the last week for this repository」で「check」をチェック
 # 備考
 
 - app.zenhub.comのBoardは、ZenHub Extensionがインストールできないブラウザからのアクセス用なので、通常はGitHubのリポジトリに表示される「ZenHub」タブからBoardやIssueの管理をおこなうようにしてください。
