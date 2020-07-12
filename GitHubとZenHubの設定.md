@@ -123,9 +123,8 @@
   - 以上で、.github/workflows/check.ymlに記載されているCheckワークフローが実行されます。初回実行はやや時間がかかります。
     - もしCheckワークフローが失敗した場合は、プルリク画面の「Check / check (pull_request)」の右側に表示される「Details」リンクからワークフローの結果画面を表示して、画面右上の「Re-run jobs」を実行してください。(Cache用アクションのPost処理が時々失敗することがあります)
     - もし「Re-run jobs」を実行しても失敗する場合は、この段階では一旦放置して頂いて構いません。(ワークフローを1回実行すればGitHubに認識されて後述する「ブランチ保護」の設定で選択できるようになるため)
-
-- fork済みのGitHubリポジトリに含まれる、GitHub Actions用のワークフローを認識させるために
-- fork済みのGitHubリポジトリ画面の右上の「Settings」を選択して設定画面を表示してください。
+    - ワークフローが成功しても失敗しても、この手順で作成したプルリクは不要なので、Closeしておいてください。
+- 次に、fork済みのGitHubリポジトリ画面の右上の「Settings」を選択して設定画面を表示してください。
 - 設定画面の「Merge button」の領域で「Allow squash merging」のみをチェックしてください。
   - この設定をしておくと、プルリクがマージされる際にコミットが一つにまとめられます。(コミットメッセージはそのまま残ります)
 - さらに「Automatically delete head branches 」もチェックしておいてください。マージ後に作業ブランチが自動で削除されるようになります。
@@ -137,7 +136,24 @@
 - 「Branch protection rules」で、下記の3つのルールを追加してください。
   - ルール1：
     - Branch name pattern：「*」
-    - 
+    - Protect matching branches：
+      - 「Require status checks to pass before merging」をチェック
+      - 「Require branches to be up to date before merging」をチェック
+      - 「Status checks found in the last week for this repository」で「check」をチェック
+    - Rules applied to everyone including administrators：
+      - 「Allow force pushes」をチェック
+  - ルール2：
+    - Branch name pattern：「master」
+    - Protect matching branches：
+      - 「Require status checks to pass before merging」をチェック
+      - 「Require branches to be up to date before merging」をチェック
+      - 「Status checks found in the last week for this repository」で「check」をチェック
+  - ルール3：
+    - Branch name pattern：「develop」
+    - Protect matching branches：
+      - 「Require status checks to pass before merging」をチェック
+      - 「Require branches to be up to date before merging」をチェック
+      - 「Status checks found in the last week for this repository」で「check」をチェック
 # 備考
 
 - app.zenhub.comのBoardは、ZenHub Extensionがインストールできないブラウザからのアクセス用なので、通常はGitHubのリポジトリに表示される「ZenHub」タブからBoardやIssueの管理をおこなうようにしてください。
