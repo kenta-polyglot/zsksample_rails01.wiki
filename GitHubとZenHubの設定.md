@@ -102,6 +102,7 @@
 - Issueを作成すると、そのリポジトリ画面の上部の「Pull requests」や「Action」等が表示されている領域に「Issues」というタブが追加されているので選択してください。
 - Issue一覧画面の右側に表示される「New Issue」ボタンの左横に「Labels」というボタンが表示されているのでクリックしてください。
 - Label一覧画面が表示されるので、追加したいLabel(例えば「feature」とか「design」とか「refactor」など)があればここで追加してください。
+  - ラベルの種類としては[こちら](https://enpedia.rxy.jp/wiki/GitHub%E3%81%A7%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E4%B8%80%E8%A6%A7)のドキュメント等が参考になるでしょう。
 
 ## Boardの確認
 
