@@ -180,6 +180,35 @@
   - HEROKU_API_KEY：Heroku画面の右上のユーザアイコンから「Account settings」を選択し、アカウント設定画面下部の「API Key」の箇所で「Reveal」ボタンを押して表示される値を入力してください。
 - ここで作成したSecretsは、masterブランチにマージが発生した際に実行される、GitHub ActionsのDeployワークフローで使用されます。(ワークフローは.github/workflows/deploy.ymlで定義されています)
 
+## チーム専用のSlackワークスペースの作成
+
+- 代表者の方は、このチーム開発作業専用のSlackワークスペースを新たに作成してください。
+  - Slackチャンネルではなく、Slackワークスペース自体を新たに作成してください。
+- Slackワークスペース名は何でも構いません。良い命名が浮かばなければGitHub Organizaionと同じ名前で作成しておいてください。
+- 新しく作成したSlackワークスペースに、メンバーおよびメンターの方を招待してください。
+- 新しく作成したSlackワークスペースに、「reminders」というPublicチャンネルを作成しておいてください。
+- 上記以外のチャンネルは、チーム内で相談して自由に作成してください。
+
+## GitHubのScheduled Remindersの導入
+
+- [Scheduled Reminders](https://docs.github.com/en/github/setting-up-and-managing-organizations-and-teams/managing-scheduled-reminders-for-your-team)は、GitHubとSlack連携用のSlackアプリです。
+- 代表者の方は、チーム用のGitHub OrganizationのSettings画面を表示してください。
+- 左側のメニューの「Scheduled reminders」を選択してください。
+- 「Add your first reminder」ボタンをクリックしてください。
+- 「Slack workspace」の左側のプルダウンで、先ほど作成したSlackワークスペースを選択してください。もし対象のSlackワークスペースが表示されない場合は、プルダウンの「Add slack workspace」を選択し、表示されるSlackの権限リクエスト画面で対象のSlackワークスペースを選択(右上のプルダウンでワークスペースを切り替えられます)してください。
+  - もしSlackの権限リクエスト画面でも対象のSlackワークスペースが表示されない場合は、まずはそのブラウザで対象のSlackワークスペースにログインしてください。
+- 「Slack workspace」の右側のテキストボックスに、「reminders」と入力してください。
+- 次に「Days」で全ての曜日を選択してください。(表示が「Weekdays」から「Everyday」に変わります)
+- 「Times」はデフォルトの「9:00 AM」を選択しておいてください。
+  - 毎日この時間にSlackに通知がおこなわれるようになります。時間を調整したい場合はチームで相談して任意の時間を設定してください。
+- 「Tracked repositories」はデフォルトの「All repositories」を選択しておいてください。
+- 「ignore drafts」がチェックされていることを確認してください。
+- 「Require review requests」がチェックされていることを確認してください。
+- 「Create reminder」ボタンをクリックしてください。
+- これで、指定した時間(この場合は毎日午前9時)に、Slackのremindersチャンネルにリマインドが通知されるようになります。
+
+
+
 # 備考
 
 - app.zenhub.comのBoardは、ZenHub Extensionがインストールできないブラウザからのアクセス用なので、通常はGitHubのリポジトリに表示される「ZenHub」タブからBoardやIssueの管理をおこなうようにしてください。
