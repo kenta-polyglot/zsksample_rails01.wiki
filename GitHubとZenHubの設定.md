@@ -195,10 +195,11 @@
 - 代表者の方は、チーム用のGitHub OrganizationのSettings画面を表示してください。
 - 左側のメニューの「Scheduled reminders」を選択してください。
 - 「Add your first reminder」ボタンをクリックしてください。
-- 「Slack workspace」の左側のプルダウンで、先ほど作成したSlackワークスペースを選択してください。もし対象のSlackワークスペースが表示されない場合は、プルダウンの「Add slack workspace」を選択し、表示されるSlackの権限リクエスト画面で対象のSlackワークスペースを選択(右上のプルダウンでワークスペースを切り替えられます)してください。
+- Scheduled Reminderの設定画面が表示されます。「Authorize Slack Workspace」ボタンが表示されている場合はそれをクリックして、既に作成済みのチーム開発用のSlackワークスペースにサインイン＆権限リクエストを承認してください。「Slack workspace」領域が表示されている場合は次の手順に進んでください。
+- 「Slack workspace」の左側のプルダウンで、先ほど作成したSlackワークスペースを選択してください。もし対象のSlackワークスペースが表示されない場合は、プルダウンの「Add slack workspace」を選択し、表示されるSlackの権限リクエスト画面で対象のSlackワークスペースを選択(右上のプルダウンでワークスペースを切り替えられます)して承認してください。「GitHub が選択したチャンネルで以下を実行する権限をリクエストしています」の画面ではとりあえず「すべてのパブリックチャンネル」を選択しておいてください。
   - もしSlackの権限リクエスト画面でも対象のSlackワークスペースが表示されない場合は、まずはそのブラウザで対象のSlackワークスペースにログインしてください。
 - 「Slack workspace」の右側のテキストボックスに、「reminders」と入力してください。
-- 次に「Days」で全ての曜日を選択してください。(表示が「Weekdays」から「Everyday」に変わります)
+- 「Days」で全ての曜日を選択してください。(表示が「Weekdays」から「Everyday」に変わります)
 - 「Times」はデフォルトの「9:00 AM」を選択しておいてください。
   - 毎日この時間にSlackに通知がおこなわれるようになります。時間を調整したい場合はチームで相談して任意の時間を設定してください。
 - 「Tracked repositories」はデフォルトの「All repositories」を選択しておいてください。
@@ -206,8 +207,25 @@
 - 「Require review requests」がチェックされていることを確認してください。
 - 「Create reminder」ボタンをクリックしてください。
 - これで、指定した時間(この場合は毎日午前9時)に、Slackのremindersチャンネルにリマインドが通知されるようになります。
-
-
+- 次に、チームの全メンバーの方は、個人のGitHubアカウントのSettings画面を表示してください。(GitHub画面の右上のプルダウンの下部の「Settings」ボタンから遷移できます)
+- 左側のメニューの「Scheduled reminders」を選択してください。
+- 代表者の方の設定作業によって、既にこのチーム用のScheduled Reminderが1件作成されているはずなので、そちらの右側の鉛筆ボタンをクリックしてください。
+- Scheduled Reminderの設定画面が表示されます。「Authorize Slack Workspace」ボタンが表示されている場合はそれをクリックして、既に作成済みのチーム開発用のSlackワークスペースにサインイン＆権限リクエストを承認してください。「Slack workspace」領域が表示されている場合は次の手順に進んでください。
+- 「Slack workspace」の下部のプルダウンで、先ほど作成したSlackワークスペースが選択されていることを確認してください。
+- 「Days」で全ての曜日を選択してください。(表示が「Weekdays」から「Everyday」に変わります)
+- 「Times」はデフォルトの「9:00 AM」を選択しておいてください。
+- 「Review requests assigned to you」がチェックされていることを確認してください。
+- 「Enable real-time alerts」をチェックして、さらに次のサブ項目を全てチェックしてください。
+  - You are assigned a review
+  - Your team is assigned a review
+  - Your PR is approved or has changes requested
+  - Someone comments on your PR
+  - Someone comments in a thread you're in
+  - You are mentioned in a comment
+  - Someone merges your pull request
+  - Your PR has merge conflicts
+  - Your PR has failed CI checks
+    - テキストボックスには「Check」と入力してください。(注：ここはまだちょっとうまく動作しないのでGitHub Communityで質問中です)
 
 # 備考
 
