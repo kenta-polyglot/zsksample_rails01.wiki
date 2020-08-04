@@ -227,7 +227,7 @@
   - Someone merges your pull request
   - Your PR has merge conflicts
   - Your PR has failed CI checks
-    - テキストボックスには「Check」と入力してください。(注：ここはまだちょっとうまく動作しないのでGitHub Communityで質問中です)
+    - テキストボックスには「check」と入力してください。
 
 # 備考
 
